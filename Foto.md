@@ -1,2 +1,2 @@
 Foto Personal
-![](https://imgur.com/z79kSvN)
+![](https://i.imgur.com/z79kSvN.jpg)
